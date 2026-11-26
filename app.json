@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Kadai",
+    "slug": "kadai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "kadai",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.kadai.mobile",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Kadai uses your location to show plans near you, sorted by distance. Your exact location is never shown to other people."
+      }
+    },
+    "android": {
+      "package": "app.kadai.mobile",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "plugins": ["expo-router", "expo-location"]
+  }
+}
